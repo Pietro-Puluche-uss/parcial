@@ -58,7 +58,7 @@
 				<groupId>org.springframework.boot</groupId>
 				<artifactId>spring-boot-maven-plugin</artifactId>
 				<configuration>
-					<mainClass>com.bardales.examenparcialapi.ExamenparcialapiApplication</mainClass>
+					<mainClass>com.puluche.examenparcialapi.ExamenparcialapiApplication</mainClass>
 				</configuration>
 			</plugin>
 		</plugins>
